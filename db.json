@@ -1,0 +1,50 @@
+{
+  "blogs": [
+    {
+      "id": 1,
+      "title": "The Future of Fintech",
+      "category": [
+        "Finance",
+        "Tech"
+      ],
+      "description": "Exploring how AI and blockchain are reshaping financial services and what it means for auditors.",
+      "date": "2026-01-11T09:12:45.120Z",
+      "coverImage": "https://images.pexels.com/photos/6801648/pexels-photo-6801648.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "content": "Automation, AI, and blockchain are redefining how financial services are built and audited. Chartered Accountants now need data fluency to interpret and validate algorithmic decisions. The winners will be those who pair domain expertise with technical literacy."
+    },
+    {
+      "id": 2,
+      "title": "Soft Skills for Auditors",
+      "category": [
+        "Skills",
+        "Career"
+      ],
+      "description": "Why communication and negotiation are now core parts of audit engagements.",
+      "date": "2026-01-05T10:30:00.000Z",
+      "coverImage": "https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "content": "Modern audit work is collaborative. Being able to explain findings clearly, navigate conflict, and coach clients on remediation separates great auditors from good ones. Storytelling turns controls testing into actionable insight."
+    },
+    {
+      "id": 3,
+      "title": "Audit Automation Tools",
+      "category": [
+        "Technology"
+      ],
+      "description": "How automation can reduce repetitive work and elevate assurance quality.",
+      "date": "2025-12-12T13:15:00.000Z",
+      "coverImage": "https://images.pexels.com/photos/669619/pexels-photo-669619.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "content": "From data ingestion to sampling to analytics, automation frees auditors to focus on judgment calls. The key is to pair strong governance with the right controls around data lineage and model validation."
+    },
+    {
+      "id": 4,
+      "title": "Sports",
+      "description": "Playing a t20 match",
+      "content": "hello",
+      "category": [
+        "Cricket footbal"
+      ],
+      "coverImage": "https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg?auto=compress&cs=tinysrgb&w=1200",
+      "date": "2026-01-21T09:40:30.831Z"
+    }
+  ]
+}
